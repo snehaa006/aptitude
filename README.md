@@ -1,4 +1,4 @@
-# Synapse
+# Synapse - Sneha
 
 **One Challenge. Every Day. A Sharper Mind.**
 
